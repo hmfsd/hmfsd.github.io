@@ -168,7 +168,7 @@ class Gallery {
       img.style.transition = 'opacity 0.25s ease';
       img.style.width = '100%';
       img.style.height = '100%';
-      img.style.objectFit = 'cover';
+      img.style.objectFit = 'contain';
       this.preview.appendChild(img);
     }
   }
