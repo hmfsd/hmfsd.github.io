@@ -166,7 +166,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (galleryContainer && photos.length > 0) {
         const gallery = new Gallery(galleryContainer, {
           autoInterval: 4000,
-          aspectRatio: '16/9',
+          aspectRatio: '3/2',
         });
         gallery.loadItems(photos);
         gallery.startAuto();
@@ -289,7 +289,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const gallery = new Gallery(galleryContainer, {
         autoInterval: 4000,
-        aspectRatio: '16/9',
+        aspectRatio: '3/2',
       });
       gallery.loadItems(photos);
       gallery.startAuto();
