@@ -2049,3 +2049,25 @@ a:hover { color: var(--cream); }
 
   .footer { padding: 28px 14px; }
 }
+
+/* Home hero: the HMF logo is the headline, so the text title is for screen readers only */
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.hero__logos { margin-bottom: 6px; }
+.hero__logos img:first-child { height: clamp(120px, 13vw, 190px) !important; }
+.hero__logos img + img { height: clamp(96px, 10vw, 150px) !important; }
+
+@media (max-width: 767px) {
+  .hero__logos img:first-child { height: 96px !important; }
+  .hero__logos img + img { height: 76px !important; }
+}
